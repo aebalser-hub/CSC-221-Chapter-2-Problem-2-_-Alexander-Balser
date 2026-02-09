@@ -1,0 +1,11 @@
+Chapter 2 Problem 2 Miles Per Gallon
+BEGIN
+
+SET MilesDriven = 375
+SET GallonsUsed 15
+
+CALCULATE mpg = MilesDriven / GallonsUsed 
+
+DISPLAY mpg
+
+END
